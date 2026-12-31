@@ -195,3 +195,7 @@ Share the original zip file. Never share your userdata folder.
 
 Included software: Python (python\LICENSE.txt), UnityPy and its libraries
 (licence details in python\Lib\site-packages).
+
+AI DISCLOSURE
+-------------
+Code written mainly by Claude, an AI made by Anthropic; directed and tested by the project owner.
